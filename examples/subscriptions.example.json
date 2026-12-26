@@ -1,0 +1,37 @@
+{
+  "autoDiscoverUnknownProviders": true,
+  "coldMissInputThreshold": 20000,
+  "routingModels": [],
+  "auxiliaryPurposes": [],
+  "auxiliaryToolPrefixes": [],
+  "subscriptions": {
+    "openai-codex": {
+      "label": "OpenAI Codex Subscription",
+      "kind": "subscription",
+      "order": 10,
+      "hidden": false,
+      "notes": "Example subscription provider with 5h and 7d quota windows."
+    },
+    "anthropic": {
+      "label": "Anthropic Subscription",
+      "kind": "subscription",
+      "order": 20,
+      "hidden": false,
+      "notes": "Example direct provider subscription."
+    },
+    "openrouter": {
+      "label": "OpenRouter (Pay-As-You-Go)",
+      "kind": "payg",
+      "order": 50,
+      "hidden": false,
+      "notes": "Example pay-as-you-go fallback provider."
+    },
+    "ollama": {
+      "label": "Local Ollama",
+      "kind": "local",
+      "order": 90,
+      "hidden": false,
+      "notes": "Local inference models with zero cloud quota burn."
+    }
+  }
+}
